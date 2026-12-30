@@ -1,0 +1,9 @@
+# Virtual environments (large and specific to this laptop)
+.venv/
+# Python's automatic cache files
+__pycache__/
+*.pyc
+# Secrets such as API keys: never save these to GitHub
+.env
+# Jupyter notebook autosaves
+.ipynb_checkpoints/
